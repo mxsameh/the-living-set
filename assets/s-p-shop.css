@@ -77,7 +77,7 @@
 
 .colc figure {
   padding: 16rem;
-  &:hover {
-    background: #80b8e9;
-  }
+}
+.coloc a:hover figure {
+  background: #80b8e9;
 }
