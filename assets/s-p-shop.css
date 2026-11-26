@@ -74,3 +74,10 @@
     margin-bottom: 48rem;
   }
 }
+
+.colc figure {
+  padding: 16rem;
+  &:hover {
+    background: #80b8e9;
+  }
+}
