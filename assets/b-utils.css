@@ -1,6 +1,7 @@
 :root {
   --h-h: 56rem;
   --p-i: 44rem;
+  --c-blue: #80B8E9;
   @media (width < 770px) {
     --h-h: 42.5rem;
     --p-i: 20rem;
