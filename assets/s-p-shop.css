@@ -28,7 +28,6 @@
     display: block;
   }
 }
-
 .colc > * {
   /* grid-column: span 2; */
   grid-column: 1 / span 3;
@@ -38,7 +37,6 @@
   &:nth-child(8n + 6),
   &:nth-child(8n + 7),
   &:nth-child(8n + 10) {
-    /* grid-column: span 3; */
     grid-column: span 2;
   }
   &:nth-child(2) {
@@ -46,15 +44,12 @@
     grid-row: 1;
   }
   &:nth-child(4n) {
-    /* grid-column: 5 / span 2; */
     grid-column: 4 / span 3;
   }
   &:nth-child(4n + 2) {
-    /* grid-column: 4 / span 3; */
     grid-column: 5 / span 2;
   }
 }
-
 .colc h1 {
   grid-column: 4 / span 3 !important;
   font-size: 80rem;
@@ -77,6 +72,6 @@
 .colc figure {
   padding: 16rem;
 }
-.colc a:hover figure {
+.coloc a:hover figure {
   background: #80b8e9;
 }
