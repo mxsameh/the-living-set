@@ -53,9 +53,9 @@
 .s-colc li{
   flex: 1;
   min-width: 0;
-
 }
 
+/*
 .s-colc li {
   &:nth-of-type(1) {
     grid-column: 1 / span 3;
@@ -74,6 +74,7 @@
     grid-column: unset !important;
   }
 }
+  */
 .s-colc > a {
   margin-top: 120rem;
   display: block;
