@@ -21,7 +21,7 @@
 }
 .colc {
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 120rem 44rem;
   @media (width < 770px) {
     gap: 48rem;
@@ -50,11 +50,8 @@
 }
 */
 
-.colc{
-
-
+.colc {
 }
-
 
 .colc h1 {
   grid-column: 4 / span 3 !important;
