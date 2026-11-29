@@ -2,6 +2,7 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 24rem;
+  overflow:hidden;
 }
 .p_g figure {
   width: 100%;
