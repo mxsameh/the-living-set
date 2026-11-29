@@ -80,6 +80,17 @@
     flex-direction:column;
   }
 
+  .s-colc > a {
+  margin-top: 120rem;
+  display: block;
+  width: 250rem;
+  margin-inline: auto;
+  @media (width < 770px) {
+    margin-top: 48rem;
+    width: 160rem;
+  }
+}
+
 .s-gal {
   margin-top: 120rem;
   @media (width < 770px) {
