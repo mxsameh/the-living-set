@@ -87,7 +87,7 @@
   }
 }
 
-  .s-colc > a div{
+  .s-colc .pc div{
     flex-direction:column;
   }
 
