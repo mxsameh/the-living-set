@@ -36,9 +36,14 @@
 }
 .s-colc ul {
   margin-top: 120rem;
+  /*
   display: grid;
   grid-template-columns: repeat(6, 1fr);
   gap: 120rem 44rem;
+  */
+  display:flex;
+  gap: 24rem;
+
   @media (width < 770px) {
     margin-top: 64rem;
     grid-template-columns: 1fr;
