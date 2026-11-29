@@ -76,6 +76,9 @@
 }
   */
 
+  .s-colc .pc figure{
+    padding: 8rem;
+  }
   .s-colc .pc div{
     flex-direction:column;
   }
