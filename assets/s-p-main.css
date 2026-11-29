@@ -76,17 +76,6 @@
 }
   */
 
-.s-colc > a {
-  margin-top: 120rem;
-  display: block;
-  width: 250rem;
-  margin-inline: auto;
-  @media (width < 770px) {
-    margin-top: 48rem;
-    width: 160rem;
-  }
-}
-
   .s-colc .pc div{
     flex-direction:column;
   }
