@@ -69,11 +69,13 @@
     margin-bottom: 64rem;
   }
 }
+
 .colc a:not(:last-child) {
   @media (width < 770px) {
     margin-bottom: 48rem;
   }
 }
+
 .colc figure {
   padding: 8rem;
 }
