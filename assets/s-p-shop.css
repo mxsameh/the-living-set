@@ -13,7 +13,7 @@
 .p {
   padding-inline: var(--p-i);
   padding-bottom: 160rem;
-  padding-top: 264rem;
+  padding-top: 160rem;
   @media (width < 770px) {
     padding-top: 64rem;
     padding-bottom: 80rem;
@@ -48,7 +48,8 @@
   }
 }
 .colc h1 {
-  grid-column: 4 / span 3 !important;
+    grid-column: 1 / -1;
+  //grid-column: 4 / span 3 !important;
   font-size: 80rem;
   line-height: 100%;
   font-family: "st";
@@ -61,14 +62,16 @@
     margin-bottom: 64rem;
   }
 }
+
 .colc a:not(:last-child) {
   @media (width < 770px) {
     margin-bottom: 48rem;
   }
 }
+
 .colc figure {
-  padding: 16rem;
+  padding: 8rem;
 }
-.coloc a:hover figure {
+.colc figure {
   background: #80b8e9;
 }

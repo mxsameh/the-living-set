@@ -2,6 +2,9 @@
   display: block;
   min-width: 0; /* ✅ Critical to prevent overflow */
 }
+.pc figure{
+  aspect-ratio: 4/5;
+}
 .pc > div {
   margin-top: 16rem;
   display: flex;
