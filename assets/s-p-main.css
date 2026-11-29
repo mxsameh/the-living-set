@@ -75,6 +75,7 @@
   }
 }
   */
+
 .s-colc > a {
   margin-top: 120rem;
   display: block;
@@ -85,6 +86,10 @@
     width: 160rem;
   }
 }
+
+  .s-colc > a div{
+    flex-direction:column;
+  }
 
 .s-gal {
   margin-top: 120rem;
