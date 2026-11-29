@@ -13,7 +13,7 @@
 .p {
   padding-inline: var(--p-i);
   padding-bottom: 160rem;
-  padding-top: 264rem;
+  padding-top: 160rem;
   @media (width < 770px) {
     padding-top: 64rem;
     padding-bottom: 80rem;
