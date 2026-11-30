@@ -86,6 +86,7 @@
 }
 .s-colc .pc div {
   flex-direction: column;
+  gap: 8rem;
 }
 
 .s-colc > a {
