@@ -28,7 +28,6 @@
     display: block;
   }
 }
-/*
 .colc > * {
   grid-column: 1 / span 3;
   &:nth-child(8n + 3),
@@ -48,12 +47,6 @@
     grid-column: 5 / span 2;
   }
 }
-*/
-
-.colc > * {
-
-}
-
 .colc h1 {
     grid-column: 1 / -1;
   //grid-column: 4 / span 3 !important;
