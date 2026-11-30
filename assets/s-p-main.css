@@ -41,7 +41,7 @@
   grid-template-columns: repeat(6, 1fr);
   gap: 120rem 44rem;
   */
-  display:flex;
+  display: flex;
   gap: 24rem;
 
   @media (width < 770px) {
@@ -50,7 +50,7 @@
     gap: 48rem;
   }
 }
-.s-colc li{
+.s-colc li {
   flex: 1;
   min-width: 0;
 }
@@ -76,14 +76,15 @@
 }
   */
 
-  .s-colc .pc figure{
-    padding: 8rem;
-  }
-  .s-colc .pc div{
-    flex-direction:column;
-  }
+.s-colc .pc figure {
+  padding: 8rem;
+  background: var(--c-blue);
+}
+.s-colc .pc div {
+  flex-direction: column;
+}
 
-  .s-colc > a {
+.s-colc > a {
   margin-top: 120rem;
   display: block;
   width: 250rem;
