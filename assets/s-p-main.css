@@ -47,7 +47,6 @@
   @media (width < 770px) {
     margin-top: 64rem;
     /* grid-template-columns: 1fr; */
-    gap: 48rem;
     flex-wrap: wrap;
   }
 }
@@ -55,6 +54,7 @@
   flex: 1;
   min-width: 0;
   @media (width < 770px) {
+    flex: unset;
     width: calc((100% - 24rem) / 2);
   }
 }
