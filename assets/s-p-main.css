@@ -46,9 +46,8 @@
 
   @media (width < 770px) {
     margin-top: 64rem;
-    grid-template-columns: 1fr;
+    /* grid-template-columns: 1fr; */
     gap: 48rem;
-    flex-direction: column;
   }
 }
 .s-colc li {
