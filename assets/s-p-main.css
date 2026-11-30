@@ -46,7 +46,6 @@
 
   @media (width < 770px) {
     margin-top: 64rem;
-    width: calc((100% - 24rem) / 2);
     /* grid-template-columns: 1fr; */
     gap: 48rem;
   }
@@ -54,6 +53,9 @@
 .s-colc li {
   flex: 1;
   min-width: 0;
+  @media (width < 770px) {
+    width: calc((100% - 24rem) / 2);
+  }
 }
 
 /*
