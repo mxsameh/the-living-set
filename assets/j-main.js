@@ -1,5 +1,5 @@
 var swiper = new Swiper(".swiper", {
-  slidesPerView: 2.5,
+  slidesPerView: 3,
   spaceBetween: "44rem",
   navigation: {
     nextEl: "#swiper-b-nxt",
@@ -12,7 +12,7 @@ var swiper = new Swiper(".swiper", {
     },
 
     770: {
-      slidesPerView: 2.5,
+      slidesPerView: 3,
       spaceBetween: 44,
     },
   },
