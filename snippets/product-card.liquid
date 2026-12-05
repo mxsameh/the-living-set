@@ -13,13 +13,9 @@
       {%- if product.price_varies -%}
         {{ min_k }}-{{ max_k }}k {{ shop.currency }}
       {%- else -%}
-        {{ min_k }}k {{ shop.currency }}
-      {%- endif -%}
-
-      {% comment %}
         {{ product.price | money_without_currency | remove: '.00' }}
         {{ shop.currency }}
-      {% endcomment %}
+      {%- endif -%}
     </p>
   </div>
 </a>
