@@ -3,18 +3,23 @@
   assign max_k = product.price_max | divided_by: 100000.0 | round: 1 | remove: '.0'
 -%}
 
-
-
-
 <a href="{{ product.url }}" class="pc">
   <figure>
     {{ product.featured_image | image_url: width: 800 | image_tag }}
   </figure>
   <div>
     <h3>{{ product.title }}</h3>
-      <p>
+    <p>
+      {%- if product.price_varies -%}
+        {{ min_k }}-{{ max_k }}k {{ shop.currency }}
+      {%- else -%}
+        {{ min_k }}k {{ shop.currency }}
+      {%- endif -%}
+
+      {% comment %}
         {{ product.price | money_without_currency | remove: '.00' }}
         {{ shop.currency }}
-      </p>
+      {% endcomment %}
+    </p>
   </div>
 </a>
