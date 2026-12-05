@@ -1,3 +1,11 @@
+{%- liquid
+  assign min_k = product.price_min | divided_by: 100000.0 | round: 1 | remove: '.0'
+  assign max_k = product.price_max | divided_by: 100000.0 | round: 1 | remove: '.0'
+-%}
+
+
+
+
 <a href="{{ product.url }}" class="pc">
   <figure>
     {{ product.featured_image | image_url: width: 800 | image_tag }}
