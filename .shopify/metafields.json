@@ -10,30 +10,50 @@
   "page": [],
   "product": [
     {
-      "key": "details",
-      "namespace": "custom",
-      "name": "details",
-      "description": "",
-      "type": {
-        "name": "multi_line_text_field",
-        "category": "TEXT"
-      }
-    },
-    {
-      "key": "size_and_fit",
-      "namespace": "custom",
-      "name": "size and fit",
-      "description": "",
-      "type": {
-        "name": "multi_line_text_field",
-        "category": "TEXT"
-      }
-    },
-    {
-      "key": "size",
+      "key": "energy-efficiency-class",
       "namespace": "shopify",
-      "name": "Size",
-      "description": "Used to specify the size of a product, such as 0-3 months or Extra large (XL)",
+      "name": "Energy efficiency class",
+      "description": "Defines the energy efficiency rating of a product, e.g. A+++",
+      "type": {
+        "name": "list.metaobject_reference",
+        "category": "REFERENCE"
+      }
+    },
+    {
+      "key": "complementary",
+      "namespace": "custom",
+      "name": "Complementary",
+      "description": "",
+      "type": {
+        "name": "list.product_reference",
+        "category": "REFERENCE"
+      }
+    },
+    {
+      "key": "related",
+      "namespace": "custom",
+      "name": "Related",
+      "description": "",
+      "type": {
+        "name": "list.product_reference",
+        "category": "REFERENCE"
+      }
+    },
+    {
+      "key": "shape",
+      "namespace": "shopify",
+      "name": "Shape",
+      "description": "Describes the geometric form or shape of a product, such as round or heart",
+      "type": {
+        "name": "list.metaobject_reference",
+        "category": "REFERENCE"
+      }
+    },
+    {
+      "key": "tableware-material",
+      "namespace": "shopify",
+      "name": "Tableware material",
+      "description": "Specifies the composition of tableware, such as bone china or earthenware",
       "type": {
         "name": "list.metaobject_reference",
         "category": "REFERENCE"
@@ -48,8 +68,49 @@
         "name": "list.metaobject_reference",
         "category": "REFERENCE"
       }
+    },
+    {
+      "key": "lumber-wood-type",
+      "namespace": "shopify",
+      "name": "Lumber/Wood type",
+      "description": "Identifies the specific type of wood or lumber used in a product, like oak or pine",
+      "type": {
+        "name": "list.metaobject_reference",
+        "category": "REFERENCE"
+      }
+    },
+    {
+      "key": "wood-finish",
+      "namespace": "shopify",
+      "name": "Wood finish",
+      "description": "Describes the finishing treatment or construction method applied to wood products (e.g., solid wood, veneered, engineered, oiled, lacquered, painted)",
+      "type": {
+        "name": "list.metaobject_reference",
+        "category": "REFERENCE"
+      }
     }
   ],
-  "variant": [],
+  "variant": [
+    {
+      "key": "width",
+      "namespace": "custom",
+      "name": "Width",
+      "description": "",
+      "type": {
+        "name": "single_line_text_field",
+        "category": "TEXT"
+      }
+    },
+    {
+      "key": "dimensions",
+      "namespace": "custom",
+      "name": "Dimensions",
+      "description": "",
+      "type": {
+        "name": "single_line_text_field",
+        "category": "TEXT"
+      }
+    }
+  ],
   "shop": []
 }
