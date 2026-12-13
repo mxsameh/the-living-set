@@ -1,0 +1,9 @@
+.p {
+  padding-inline: var(--p-i);
+  padding-top: 80rem;
+  padding-bottom: 160rem;
+  @media (width < 770px) {
+    padding-top: 64rem;
+    padding-bottom: 80rem;
+  }
+}
