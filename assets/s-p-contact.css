@@ -29,7 +29,6 @@
   font-size: 24rem;
   gap: 24rem;
   @media (width < 770px) {
-    font-size: 16rem;
-    gap: 16rem;
+    font-size: 18rem;
   }
 }
