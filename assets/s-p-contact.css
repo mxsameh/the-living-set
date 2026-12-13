@@ -1,0 +1,38 @@
+body {
+  background: #80b8e9;
+}
+
+.p {
+  padding-inline: var(--p-i);
+  padding-top: 80rem;
+  padding-bottom: 160rem;
+  position: relative;
+  min-height: 80vh;
+  @media (width < 770px) {
+    padding-top: 64rem;
+    padding-bottom: 80rem;
+  }
+}
+.p h1 {
+  font-size: 64rem;
+  text-align: center;
+  font-family: "st";
+  @media (width < 770px) {
+    font-size: 40rem;
+  }
+}
+.p div {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 24rem;
+  gap: 24rem;
+  @media (width < 770px) {
+    font-size: 18rem;
+  }
+}
