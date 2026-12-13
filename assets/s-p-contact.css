@@ -2,6 +2,9 @@
   padding-inline: var(--p-i);
   padding-top: 80rem;
   padding-bottom: 160rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   @media (width < 770px) {
     padding-top: 64rem;
     padding-bottom: 80rem;
@@ -11,4 +14,6 @@
   font-size: 40rem;
   text-align: center;
   font-family: "st";
+}
+.p div {
 }
