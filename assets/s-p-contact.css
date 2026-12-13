@@ -13,6 +13,9 @@
   font-size: 64rem;
   text-align: center;
   font-family: "st";
+  @media (width < 770px) {
+    font-size: 40rem;
+  }
 }
 .p div {
   position: absolute;
@@ -25,4 +28,8 @@
   justify-content: center;
   font-size: 24rem;
   gap: 24rem;
+  @media (width < 770px) {
+    font-size: 16rem;
+    gap: 16rem;
+  }
 }
