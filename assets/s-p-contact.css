@@ -13,5 +13,7 @@
   font-family: "st";
 }
 .p div {
-    posi
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
 }
