@@ -1,3 +1,7 @@
+body {
+  background: #80b8e9;
+}
+
 .p {
   padding-inline: var(--p-i);
   padding-top: 80rem;
