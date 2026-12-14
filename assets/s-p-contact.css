@@ -21,6 +21,14 @@ body {
     font-size: 40rem;
   }
 }
+.p h3 {
+  font-size: 40rem;
+  text-align: center;
+  font-family: "st";
+  @media (width < 770px) {
+    font-size: 24rem;
+  }
+}
 .p div {
   position: absolute;
   top: 50%;
